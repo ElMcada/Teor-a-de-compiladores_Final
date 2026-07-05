@@ -21,75 +21,198 @@ $__local_stdio_printf_options = comdat any
 
 $_vfprintf_l = comdat any
 
-$"??_C@_0BM@NLNLBMNN@Ecuacion?5leida?3?52x?$CL3y?5?$DN?510?6?$AA@" = comdat any
+$"??_C@_0BM@NJJNKCIE@Ecuacion?5leida?3?52x?$CL3y?5?$DN?513?6?$AA@" = comdat any
 
-$"??_C@_0CI@LOHGINBE@Extraido?3?5Coeficiente?52?5con?5Vari@" = comdat any
+$"??_C@_0DK@BHNIHAOJ@Extraido?3?5Coeficiente?52?40?5con?5Va@" = comdat any
 
-$"??_C@_0CI@FAOGFBMC@Extraido?3?5Coeficiente?53?5con?5Vari@" = comdat any
+$"??_C@_0DK@FFEKCECE@Extraido?3?5Coeficiente?53?40?5con?5Va@" = comdat any
 
-$"??_C@_0BL@KHNIMGH@Ecuacion?5leida?3?51x?91y?5?$DN?55?6?$AA@" = comdat any
+$"??_C@_0BL@HJGHPFON@Ecuacion?5leida?3?51x?$CL1y?5?$DN?55?6?$AA@" = comdat any
 
-$"??_C@_0CI@FEPAFAHG@Extraido?3?5Coeficiente?51?5con?5Vari@" = comdat any
+$"??_C@_0DK@HDDIALBH@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
 
-$"??_C@_0CI@FFDCDKEB@Extraido?3?5Coeficiente?51?5con?5Vari@" = comdat any
+$"??_C@_0DK@KENKILEP@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
 
-$"??_C@_0DH@MOIFILGJ@?6?$DO?$DO?5INICIANDO?5ENTORNO?5MULTIAGENT@" = comdat any
+$"??_C@_0CL@DFDPLDGN@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = comdat any
 
-$"??_C@_0CK@IDICNHMI@Analizando?5consistencia?5de?5siste@" = comdat any
+$"??_C@_0CH@PBGPCEBJ@Analizando?5consistencia?5de?5siste@" = comdat any
 
 $"??_C@_0CL@LAOGCLBB@2?5ecuaciones?5con?52?5incognitas?5de@" = comdat any
 
-$"??_C@_0CJ@JJBEAIFL@Estado?3?5Sistema?5determinado?1comp@" = comdat any
+$"??_C@_0CN@FOOAABAH@Generando?5espacio?5de?5matriz?5para@" = comdat any
 
-$"??_C@_0DA@MOBHEL@Generando?5espacio?5de?5matriz?5para@" = comdat any
-
-$"??_C@_0CP@POMFJAFD@Resultado?5final?5calculado?3?5x?5?$DN?55@" = comdat any
+$"??_C@_0DB@LHPEHEDF@Resultado?5final?5calculado?3?5x?5?$DN?52@" = comdat any
 
 $"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@" = comdat any
 
-$"??_C@_0BM@FOOHJJMM@Ecuacion?5leida?3?55a?$CL2b?5?$DN?520?6?$AA@" = comdat any
+$"??_C@_0BM@FJHDHMGI@Ecuacion?5leida?3?52b?$CL5a?5?$DN?520?6?$AA@" = comdat any
 
-$"??_C@_0CI@EMKPBPIP@Extraido?3?5Coeficiente?55?5con?5Vari@" = comdat any
+$"??_C@_0DK@HJIPFAJH@Extraido?3?5Coeficiente?52?40?5con?5Va@" = comdat any
 
-$"??_C@_0CI@KPMHKLLC@Extraido?3?5Coeficiente?52?5con?5Vari@" = comdat any
+$"??_C@_0DK@IGGJPFFH@Extraido?3?5Coeficiente?55?40?5con?5Va@" = comdat any
 
-$"??_C@_0BM@DPMKKALJ@Ecuacion?5leida?3?51a?$CL4b?5?$DN?512?6?$AA@" = comdat any
+$"??_C@_0BM@PKJDPDAE@Ecuacion?5leida?3?54b?$CL1a?5?$DN?512?6?$AA@" = comdat any
 
-$"??_C@_0CI@EHAHMIIJ@Extraido?3?5Coeficiente?51?5con?5Vari@" = comdat any
+$"??_C@_0DK@LAEPKHGL@Extraido?3?5Coeficiente?54?40?5con?5Va@" = comdat any
 
-$"??_C@_0CI@KBLLBHDH@Extraido?3?5Coeficiente?54?5con?5Vari@" = comdat any
+$"??_C@_0DK@LODJKNMA@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
 
-$"??_C@_0DH@FFNCKACM@?6?$DO?$DO?5INICIANDO?5ENTORNO?5MULTIAGENT@" = comdat any
+$"??_C@_0CL@KOGIJICI@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = comdat any
 
-$"??_C@_0CK@BINFPMIN@Analizando?5consistencia?5de?5siste@" = comdat any
+$"??_C@_0CH@MMANHAJN@Analizando?5consistencia?5de?5siste@" = comdat any
 
-$"??_C@_0DA@JLJJDMAO@Generando?5espacio?5de?5matriz?5para@" = comdat any
+$"??_C@_0CN@GDICFFID@Generando?5espacio?5de?5matriz?5para@" = comdat any
 
 $"??_C@_0DB@LDMAFDPM@Resultado?5final?5calculado?3?5a?5?$DN?53@" = comdat any
 
-@"??_C@_0BM@NLNLBMNN@Ecuacion?5leida?3?52x?$CL3y?5?$DN?510?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 2x+3y = 10\0A\00", comdat, align 1
-@"??_C@_0CI@LOHGINBE@Extraido?3?5Coeficiente?52?5con?5Vari@" = linkonce_odr dso_local unnamed_addr constant [40 x i8] c"Extraido: Coeficiente 2 con Variable x\0A\00", comdat, align 1
-@"??_C@_0CI@FAOGFBMC@Extraido?3?5Coeficiente?53?5con?5Vari@" = linkonce_odr dso_local unnamed_addr constant [40 x i8] c"Extraido: Coeficiente 3 con Variable y\0A\00", comdat, align 1
-@"??_C@_0BL@KHNIMGH@Ecuacion?5leida?3?51x?91y?5?$DN?55?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [27 x i8] c"Ecuacion leida: 1x-1y = 5\0A\00", comdat, align 1
-@"??_C@_0CI@FEPAFAHG@Extraido?3?5Coeficiente?51?5con?5Vari@" = linkonce_odr dso_local unnamed_addr constant [40 x i8] c"Extraido: Coeficiente 1 con Variable x\0A\00", comdat, align 1
-@"??_C@_0CI@FFDCDKEB@Extraido?3?5Coeficiente?51?5con?5Vari@" = linkonce_odr dso_local unnamed_addr constant [40 x i8] c"Extraido: Coeficiente 1 con Variable y\0A\00", comdat, align 1
-@"??_C@_0DH@MOIFILGJ@?6?$DO?$DO?5INICIANDO?5ENTORNO?5MULTIAGENT@" = linkonce_odr dso_local unnamed_addr constant [55 x i8] c"\0A>> INICIANDO ENTORNO MULTIAGENTE PARA: sistema_XY <<\0A\00", comdat, align 1
-@"??_C@_0CK@IDICNHMI@Analizando?5consistencia?5de?5siste@" = linkonce_odr dso_local unnamed_addr constant [42 x i8] c"Analizando consistencia de sistema_XY...\0A\00", comdat, align 1
+$"??_C@_0BL@BCEBIOFC@Ecuacion?5leida?3?51m?$CL1n?5?$DN?58?6?$AA@" = comdat any
+
+$"??_C@_0DK@FOPALNKH@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
+
+$"??_C@_0DK@PNKGDLAO@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
+
+$"??_C@_0BL@GMMMHCAO@Ecuacion?5leida?3?51m?91n?5?$DN?52?6?$AA@" = comdat any
+
+$"??_C@_0DL@CDMOHJJH@Extraido?3?5Coeficiente?5?91?40?5con?5V@" = comdat any
+
+$"??_C@_0CL@BOAKDCCH@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = comdat any
+
+$"??_C@_0CH@IPMBDGEB@Analizando?5consistencia?5de?5siste@" = comdat any
+
+$"??_C@_0CN@CAEOBDFP@Generando?5espacio?5de?5matriz?5para@" = comdat any
+
+$"??_C@_0DB@DDGJBCJI@Resultado?5final?5calculado?3?5m?5?$DN?55@" = comdat any
+
+$"??_C@_0BM@DJCKBGNN@Ecuacion?5leida?3?53p?$CL2q?5?$DN?514?6?$AA@" = comdat any
+
+$"??_C@_0DK@ILAJLJPJ@Extraido?3?5Coeficiente?53?40?5con?5Va@" = comdat any
+
+$"??_C@_0DK@MJJLONDE@Extraido?3?5Coeficiente?52?40?5con?5Va@" = comdat any
+
+$"??_C@_0BM@KPBBAIKM@Ecuacion?5leida?3?51p?$CL4q?5?$DN?518?6?$AA@" = comdat any
+
+$"??_C@_0DK@HKJJBGJC@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
+
+$"??_C@_0DK@FLBKMI@Extraido?3?5Coeficiente?54?40?5con?5Va@" = comdat any
+
+$"??_C@_0CL@OKIDHPGH@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = comdat any
+
+$"??_C@_0CH@DKMIFNEO@Analizando?5consistencia?5de?5siste@" = comdat any
+
+$"??_C@_0CN@JFEHHIFA@Generando?5espacio?5de?5matriz?5para@" = comdat any
+
+$"??_C@_0DB@HBNDINPO@Resultado?5final?5calculado?3?5p?5?$DN?52@" = comdat any
+
+$"??_C@_0BL@MKDFDKGK@Ecuacion?5leida?3?51r?$CL1s?5?$DN?55?6?$AA@" = comdat any
+
+$"??_C@_0DK@OCNBAGD@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
+
+$"??_C@_0DK@NJMPJADL@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
+
+$"??_C@_0BL@FLAPMPDI@Ecuacion?5leida?3?52r?$CL1s?5?$DN?58?6?$AA@" = comdat any
+
+$"??_C@_0DK@GKMNGLJN@Extraido?3?5Coeficiente?52?40?5con?5Va@" = comdat any
+
+$"??_C@_0BL@LOCGOLDM@Ecuacion?5leida?3?51r?91s?5?$DN?51?6?$AA@" = comdat any
+
+$"??_C@_0DL@HKHNCKC@Extraido?3?5Coeficiente?5?91?40?5con?5V@" = comdat any
+
+$"??_C@_0CL@DANEMPEF@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = comdat any
+
+$"??_C@_0CH@JDEFEBKL@Analizando?5consistencia?5de?5siste@" = comdat any
+
+$"??_C@_0CL@PHPFNNOK@3?5ecuaciones?5con?52?5incognitas?5de@" = comdat any
+
+$"??_C@_0DB@IKPPFCBB@?$FLERROR?$FN?5Sistema?5no?5balanceado?5di@" = comdat any
+
+$"??_C@_0CN@DMMKGELF@Generando?5espacio?5de?5matriz?5para@" = comdat any
+
+$"??_C@_0GB@EILIPIFJ@?$FLERROR?5MATEMATICO?$FN?5Dimensiones?5d@" = comdat any
+
+$"??_C@_0BL@HIJHLAON@Ecuacion?5leida?3?51u?$CL1v?5?$DN?56?6?$AA@" = comdat any
+
+$"??_C@_0DK@EEBDJLCI@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
+
+$"??_C@_0DK@OHEFBNIB@Extraido?3?5Coeficiente?51?40?5con?5Va@" = comdat any
+
+$"??_C@_0BM@NNJAIDFL@Ecuacion?5leida?3?52u?$CL2v?5?$DN?512?6?$AA@" = comdat any
+
+$"??_C@_0DK@CAPDOANG@Extraido?3?5Coeficiente?52?40?5con?5Va@" = comdat any
+
+$"??_C@_0DK@IDKFGGHP@Extraido?3?5Coeficiente?52?40?5con?5Va@" = comdat any
+
+$"??_C@_0CL@KFLOGAHI@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = comdat any
+
+$"??_C@_0CH@IFJLLPJ@Analizando?5consistencia?5de?5siste@" = comdat any
+
+$"??_C@_0CN@KHNGJOOH@Generando?5espacio?5de?5matriz?5para@" = comdat any
+
+$"??_C@_0EO@JMINKOPA@?$FLERROR?5MATEMATICO?$FN?5Sistema?5Incom@" = comdat any
+
+@"??_C@_0BM@NJJNKCIE@Ecuacion?5leida?3?52x?$CL3y?5?$DN?513?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 2x+3y = 13\0A\00", comdat, align 1
+@"??_C@_0DK@BHNIHAOJ@Extraido?3?5Coeficiente?52?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 2.0 con Variable x (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@FFEKCECE@Extraido?3?5Coeficiente?53?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 3.0 con Variable y (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0BL@HJGHPFON@Ecuacion?5leida?3?51x?$CL1y?5?$DN?55?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [27 x i8] c"Ecuacion leida: 1x+1y = 5\0A\00", comdat, align 1
+@"??_C@_0DK@HDDIALBH@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable x (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@KENKILEP@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable y (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0CL@DFDPLDGN@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = linkonce_odr dso_local unnamed_addr constant [43 x i8] c"\0A>> INICIANDO ENTORNO PARA: sistema_XY <<\0A\00", comdat, align 1
+@"??_C@_0CH@PBGPCEBJ@Analizando?5consistencia?5de?5siste@" = linkonce_odr dso_local unnamed_addr constant [39 x i8] c"Analizando consistencia de sistema_XY\0A\00", comdat, align 1
 @"??_C@_0CL@LAOGCLBB@2?5ecuaciones?5con?52?5incognitas?5de@" = linkonce_odr dso_local unnamed_addr constant [43 x i8] c"2 ecuaciones con 2 incognitas detectadas.\0A\00", comdat, align 1
-@"??_C@_0CJ@JJBEAIFL@Estado?3?5Sistema?5determinado?1comp@" = linkonce_odr dso_local unnamed_addr constant [41 x i8] c"Estado: Sistema determinado/compatible.\0A\00", comdat, align 1
-@"??_C@_0DA@MOBHEL@Generando?5espacio?5de?5matriz?5para@" = linkonce_odr dso_local unnamed_addr constant [48 x i8] c"Generando espacio de matriz para sistema_XY...\0A\00", comdat, align 1
-@"??_C@_0CP@POMFJAFD@Resultado?5final?5calculado?3?5x?5?$DN?55@" = linkonce_odr dso_local unnamed_addr constant [47 x i8] c"Resultado final calculado: x = 5.0 | y = 0.0\0A\0A\00", comdat, align 1
+@"??_C@_0CN@FOOAABAH@Generando?5espacio?5de?5matriz?5para@" = linkonce_odr dso_local unnamed_addr constant [45 x i8] c"Generando espacio de matriz para sistema_XY\0A\00", comdat, align 1
+@"??_C@_0DB@LHPEHEDF@Resultado?5final?5calculado?3?5x?5?$DN?52@" = linkonce_odr dso_local unnamed_addr constant [49 x i8] c"Resultado final calculado: x = 2.00 | y = 3.00\0A\0A\00", comdat, align 1
 @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@" = linkonce_odr dso_local unnamed_addr constant [73 x i8] c"----------------------------------------------------------------------\0A\0A\00", comdat, align 1
-@"??_C@_0BM@FOOHJJMM@Ecuacion?5leida?3?55a?$CL2b?5?$DN?520?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 5a+2b = 20\0A\00", comdat, align 1
-@"??_C@_0CI@EMKPBPIP@Extraido?3?5Coeficiente?55?5con?5Vari@" = linkonce_odr dso_local unnamed_addr constant [40 x i8] c"Extraido: Coeficiente 5 con Variable a\0A\00", comdat, align 1
-@"??_C@_0CI@KPMHKLLC@Extraido?3?5Coeficiente?52?5con?5Vari@" = linkonce_odr dso_local unnamed_addr constant [40 x i8] c"Extraido: Coeficiente 2 con Variable b\0A\00", comdat, align 1
-@"??_C@_0BM@DPMKKALJ@Ecuacion?5leida?3?51a?$CL4b?5?$DN?512?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 1a+4b = 12\0A\00", comdat, align 1
-@"??_C@_0CI@EHAHMIIJ@Extraido?3?5Coeficiente?51?5con?5Vari@" = linkonce_odr dso_local unnamed_addr constant [40 x i8] c"Extraido: Coeficiente 1 con Variable a\0A\00", comdat, align 1
-@"??_C@_0CI@KBLLBHDH@Extraido?3?5Coeficiente?54?5con?5Vari@" = linkonce_odr dso_local unnamed_addr constant [40 x i8] c"Extraido: Coeficiente 4 con Variable b\0A\00", comdat, align 1
-@"??_C@_0DH@FFNCKACM@?6?$DO?$DO?5INICIANDO?5ENTORNO?5MULTIAGENT@" = linkonce_odr dso_local unnamed_addr constant [55 x i8] c"\0A>> INICIANDO ENTORNO MULTIAGENTE PARA: sistema_AB <<\0A\00", comdat, align 1
-@"??_C@_0CK@BINFPMIN@Analizando?5consistencia?5de?5siste@" = linkonce_odr dso_local unnamed_addr constant [42 x i8] c"Analizando consistencia de sistema_AB...\0A\00", comdat, align 1
-@"??_C@_0DA@JLJJDMAO@Generando?5espacio?5de?5matriz?5para@" = linkonce_odr dso_local unnamed_addr constant [48 x i8] c"Generando espacio de matriz para sistema_AB...\0A\00", comdat, align 1
+@"??_C@_0BM@FJHDHMGI@Ecuacion?5leida?3?52b?$CL5a?5?$DN?520?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 2b+5a = 20\0A\00", comdat, align 1
+@"??_C@_0DK@HJIPFAJH@Extraido?3?5Coeficiente?52?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 2.0 con Variable b (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@IGGJPFFH@Extraido?3?5Coeficiente?55?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 5.0 con Variable a (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0BM@PKJDPDAE@Ecuacion?5leida?3?54b?$CL1a?5?$DN?512?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 4b+1a = 12\0A\00", comdat, align 1
+@"??_C@_0DK@LAEPKHGL@Extraido?3?5Coeficiente?54?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 4.0 con Variable b (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@LODJKNMA@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable a (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0CL@KOGIJICI@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = linkonce_odr dso_local unnamed_addr constant [43 x i8] c"\0A>> INICIANDO ENTORNO PARA: sistema_AB <<\0A\00", comdat, align 1
+@"??_C@_0CH@MMANHAJN@Analizando?5consistencia?5de?5siste@" = linkonce_odr dso_local unnamed_addr constant [39 x i8] c"Analizando consistencia de sistema_AB\0A\00", comdat, align 1
+@"??_C@_0CN@GDICFFID@Generando?5espacio?5de?5matriz?5para@" = linkonce_odr dso_local unnamed_addr constant [45 x i8] c"Generando espacio de matriz para sistema_AB\0A\00", comdat, align 1
 @"??_C@_0DB@LDMAFDPM@Resultado?5final?5calculado?3?5a?5?$DN?53@" = linkonce_odr dso_local unnamed_addr constant [49 x i8] c"Resultado final calculado: a = 3.11 | b = 2.22\0A\0A\00", comdat, align 1
+@"??_C@_0BL@BCEBIOFC@Ecuacion?5leida?3?51m?$CL1n?5?$DN?58?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [27 x i8] c"Ecuacion leida: 1m+1n = 8\0A\00", comdat, align 1
+@"??_C@_0DK@FOPALNKH@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable m (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@PNKGDLAO@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable n (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0BL@GMMMHCAO@Ecuacion?5leida?3?51m?91n?5?$DN?52?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [27 x i8] c"Ecuacion leida: 1m-1n = 2\0A\00", comdat, align 1
+@"??_C@_0DL@CDMOHJJH@Extraido?3?5Coeficiente?5?91?40?5con?5V@" = linkonce_odr dso_local unnamed_addr constant [59 x i8] c"Extraido: Coeficiente -1.0 con Variable n (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0CL@BOAKDCCH@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = linkonce_odr dso_local unnamed_addr constant [43 x i8] c"\0A>> INICIANDO ENTORNO PARA: sistema_MN <<\0A\00", comdat, align 1
+@"??_C@_0CH@IPMBDGEB@Analizando?5consistencia?5de?5siste@" = linkonce_odr dso_local unnamed_addr constant [39 x i8] c"Analizando consistencia de sistema_MN\0A\00", comdat, align 1
+@"??_C@_0CN@CAEOBDFP@Generando?5espacio?5de?5matriz?5para@" = linkonce_odr dso_local unnamed_addr constant [45 x i8] c"Generando espacio de matriz para sistema_MN\0A\00", comdat, align 1
+@"??_C@_0DB@DDGJBCJI@Resultado?5final?5calculado?3?5m?5?$DN?55@" = linkonce_odr dso_local unnamed_addr constant [49 x i8] c"Resultado final calculado: m = 5.00 | n = 3.00\0A\0A\00", comdat, align 1
+@"??_C@_0BM@DJCKBGNN@Ecuacion?5leida?3?53p?$CL2q?5?$DN?514?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 3p+2q = 14\0A\00", comdat, align 1
+@"??_C@_0DK@ILAJLJPJ@Extraido?3?5Coeficiente?53?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 3.0 con Variable p (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@MJJLONDE@Extraido?3?5Coeficiente?52?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 2.0 con Variable q (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0BM@KPBBAIKM@Ecuacion?5leida?3?51p?$CL4q?5?$DN?518?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 1p+4q = 18\0A\00", comdat, align 1
+@"??_C@_0DK@HKJJBGJC@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable p (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@FLBKMI@Extraido?3?5Coeficiente?54?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 4.0 con Variable q (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0CL@OKIDHPGH@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = linkonce_odr dso_local unnamed_addr constant [43 x i8] c"\0A>> INICIANDO ENTORNO PARA: sistema_PQ <<\0A\00", comdat, align 1
+@"??_C@_0CH@DKMIFNEO@Analizando?5consistencia?5de?5siste@" = linkonce_odr dso_local unnamed_addr constant [39 x i8] c"Analizando consistencia de sistema_PQ\0A\00", comdat, align 1
+@"??_C@_0CN@JFEHHIFA@Generando?5espacio?5de?5matriz?5para@" = linkonce_odr dso_local unnamed_addr constant [45 x i8] c"Generando espacio de matriz para sistema_PQ\0A\00", comdat, align 1
+@"??_C@_0DB@HBNDINPO@Resultado?5final?5calculado?3?5p?5?$DN?52@" = linkonce_odr dso_local unnamed_addr constant [49 x i8] c"Resultado final calculado: p = 2.00 | q = 4.00\0A\0A\00", comdat, align 1
+@"??_C@_0BL@MKDFDKGK@Ecuacion?5leida?3?51r?$CL1s?5?$DN?55?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [27 x i8] c"Ecuacion leida: 1r+1s = 5\0A\00", comdat, align 1
+@"??_C@_0DK@OCNBAGD@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable r (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@NJMPJADL@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable s (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0BL@FLAPMPDI@Ecuacion?5leida?3?52r?$CL1s?5?$DN?58?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [27 x i8] c"Ecuacion leida: 2r+1s = 8\0A\00", comdat, align 1
+@"??_C@_0DK@GKMNGLJN@Extraido?3?5Coeficiente?52?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 2.0 con Variable r (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0BL@LOCGOLDM@Ecuacion?5leida?3?51r?91s?5?$DN?51?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [27 x i8] c"Ecuacion leida: 1r-1s = 1\0A\00", comdat, align 1
+@"??_C@_0DL@HKHNCKC@Extraido?3?5Coeficiente?5?91?40?5con?5V@" = linkonce_odr dso_local unnamed_addr constant [59 x i8] c"Extraido: Coeficiente -1.0 con Variable s (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0CL@DANEMPEF@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = linkonce_odr dso_local unnamed_addr constant [43 x i8] c"\0A>> INICIANDO ENTORNO PARA: sistema_RS <<\0A\00", comdat, align 1
+@"??_C@_0CH@JDEFEBKL@Analizando?5consistencia?5de?5siste@" = linkonce_odr dso_local unnamed_addr constant [39 x i8] c"Analizando consistencia de sistema_RS\0A\00", comdat, align 1
+@"??_C@_0CL@PHPFNNOK@3?5ecuaciones?5con?52?5incognitas?5de@" = linkonce_odr dso_local unnamed_addr constant [43 x i8] c"3 ecuaciones con 2 incognitas detectadas.\0A\00", comdat, align 1
+@"??_C@_0DB@IKPPFCBB@?$FLERROR?$FN?5Sistema?5no?5balanceado?5di@" = linkonce_odr dso_local unnamed_addr constant [49 x i8] c"[ERROR] Sistema no balanceado dimensionalmente.\0A\00", comdat, align 1
+@"??_C@_0CN@DMMKGELF@Generando?5espacio?5de?5matriz?5para@" = linkonce_odr dso_local unnamed_addr constant [45 x i8] c"Generando espacio de matriz para sistema_RS\0A\00", comdat, align 1
+@"??_C@_0GB@EILIPIFJ@?$FLERROR?5MATEMATICO?$FN?5Dimensiones?5d@" = linkonce_odr dso_local unnamed_addr constant [97 x i8] c"[ERROR MATEMATICO] Dimensiones de matriz no optimizadas para Cramer 2x2 nativo en este bloque.\0A\0A\00", comdat, align 1
+@"??_C@_0BL@HIJHLAON@Ecuacion?5leida?3?51u?$CL1v?5?$DN?56?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [27 x i8] c"Ecuacion leida: 1u+1v = 6\0A\00", comdat, align 1
+@"??_C@_0DK@EEBDJLCI@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable u (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@OHEFBNIB@Extraido?3?5Coeficiente?51?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 1.0 con Variable v (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0BM@NNJAIDFL@Ecuacion?5leida?3?52u?$CL2v?5?$DN?512?6?$AA@" = linkonce_odr dso_local unnamed_addr constant [28 x i8] c"Ecuacion leida: 2u+2v = 12\0A\00", comdat, align 1
+@"??_C@_0DK@CAPDOANG@Extraido?3?5Coeficiente?52?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 2.0 con Variable u (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0DK@IDKFGGHP@Extraido?3?5Coeficiente?52?40?5con?5Va@" = linkonce_odr dso_local unnamed_addr constant [58 x i8] c"Extraido: Coeficiente 2.0 con Variable v (Monomio Mixto)\0A\00", comdat, align 1
+@"??_C@_0CL@KFLOGAHI@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@" = linkonce_odr dso_local unnamed_addr constant [43 x i8] c"\0A>> INICIANDO ENTORNO PARA: sistema_UV <<\0A\00", comdat, align 1
+@"??_C@_0CH@IFJLLPJ@Analizando?5consistencia?5de?5siste@" = linkonce_odr dso_local unnamed_addr constant [39 x i8] c"Analizando consistencia de sistema_UV\0A\00", comdat, align 1
+@"??_C@_0CN@KHNGJOOH@Generando?5espacio?5de?5matriz?5para@" = linkonce_odr dso_local unnamed_addr constant [45 x i8] c"Generando espacio de matriz para sistema_UV\0A\00", comdat, align 1
+@"??_C@_0EO@JMINKOPA@?$FLERROR?5MATEMATICO?$FN?5Sistema?5Incom@" = linkonce_odr dso_local unnamed_addr constant [78 x i8] c"[ERROR MATEMATICO] Sistema Incompatible o Indeterminado (Determinante = 0).\0A\0A\00", comdat, align 1
 @__local_stdio_printf_options._OptionsStorage = internal global i64 0, align 8
 
 ; Function Attrs: noinline nounwind optnone uwtable
@@ -168,32 +291,82 @@ define linkonce_odr dso_local i32 @_vsnprintf(ptr noundef %0, i64 noundef %1, pt
 
 ; Function Attrs: noinline nounwind optnone uwtable
 define dso_local void @resolver_sistema_sel() #0 {
-  %1 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@NLNLBMNN@Ecuacion?5leida?3?52x?$CL3y?5?$DN?510?6?$AA@")
-  %2 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CI@LOHGINBE@Extraido?3?5Coeficiente?52?5con?5Vari@")
-  %3 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CI@FAOGFBMC@Extraido?3?5Coeficiente?53?5con?5Vari@")
-  %4 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BL@KHNIMGH@Ecuacion?5leida?3?51x?91y?5?$DN?55?6?$AA@")
-  %5 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CI@FEPAFAHG@Extraido?3?5Coeficiente?51?5con?5Vari@")
-  %6 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CI@FFDCDKEB@Extraido?3?5Coeficiente?51?5con?5Vari@")
-  %7 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DH@MOIFILGJ@?6?$DO?$DO?5INICIANDO?5ENTORNO?5MULTIAGENT@")
-  %8 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CK@IDICNHMI@Analizando?5consistencia?5de?5siste@")
+  %1 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@NJJNKCIE@Ecuacion?5leida?3?52x?$CL3y?5?$DN?513?6?$AA@")
+  %2 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@BHNIHAOJ@Extraido?3?5Coeficiente?52?40?5con?5Va@")
+  %3 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@FFEKCECE@Extraido?3?5Coeficiente?53?40?5con?5Va@")
+  %4 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BL@HJGHPFON@Ecuacion?5leida?3?51x?$CL1y?5?$DN?55?6?$AA@")
+  %5 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@HDDIALBH@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %6 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@KENKILEP@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %7 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@DFDPLDGN@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@")
+  %8 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CH@PBGPCEBJ@Analizando?5consistencia?5de?5siste@")
   %9 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@LAOGCLBB@2?5ecuaciones?5con?52?5incognitas?5de@")
-  %10 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CJ@JJBEAIFL@Estado?3?5Sistema?5determinado?1comp@")
-  %11 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DA@MOBHEL@Generando?5espacio?5de?5matriz?5para@")
-  %12 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CP@POMFJAFD@Resultado?5final?5calculado?3?5x?5?$DN?55@")
-  %13 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@")
-  %14 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@FOOHJJMM@Ecuacion?5leida?3?55a?$CL2b?5?$DN?520?6?$AA@")
-  %15 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CI@EMKPBPIP@Extraido?3?5Coeficiente?55?5con?5Vari@")
-  %16 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CI@KPMHKLLC@Extraido?3?5Coeficiente?52?5con?5Vari@")
-  %17 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@DPMKKALJ@Ecuacion?5leida?3?51a?$CL4b?5?$DN?512?6?$AA@")
-  %18 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CI@EHAHMIIJ@Extraido?3?5Coeficiente?51?5con?5Vari@")
-  %19 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CI@KBLLBHDH@Extraido?3?5Coeficiente?54?5con?5Vari@")
-  %20 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DH@FFNCKACM@?6?$DO?$DO?5INICIANDO?5ENTORNO?5MULTIAGENT@")
-  %21 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CK@BINFPMIN@Analizando?5consistencia?5de?5siste@")
-  %22 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@LAOGCLBB@2?5ecuaciones?5con?52?5incognitas?5de@")
-  %23 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CJ@JJBEAIFL@Estado?3?5Sistema?5determinado?1comp@")
-  %24 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DA@JLJJDMAO@Generando?5espacio?5de?5matriz?5para@")
-  %25 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DB@LDMAFDPM@Resultado?5final?5calculado?3?5a?5?$DN?53@")
-  %26 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@")
+  %10 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CN@FOOAABAH@Generando?5espacio?5de?5matriz?5para@")
+  %11 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DB@LHPEHEDF@Resultado?5final?5calculado?3?5x?5?$DN?52@")
+  %12 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@")
+  %13 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@FJHDHMGI@Ecuacion?5leida?3?52b?$CL5a?5?$DN?520?6?$AA@")
+  %14 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@HJIPFAJH@Extraido?3?5Coeficiente?52?40?5con?5Va@")
+  %15 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@IGGJPFFH@Extraido?3?5Coeficiente?55?40?5con?5Va@")
+  %16 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@PKJDPDAE@Ecuacion?5leida?3?54b?$CL1a?5?$DN?512?6?$AA@")
+  %17 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@LAEPKHGL@Extraido?3?5Coeficiente?54?40?5con?5Va@")
+  %18 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@LODJKNMA@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %19 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@KOGIJICI@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@")
+  %20 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CH@MMANHAJN@Analizando?5consistencia?5de?5siste@")
+  %21 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@LAOGCLBB@2?5ecuaciones?5con?52?5incognitas?5de@")
+  %22 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CN@GDICFFID@Generando?5espacio?5de?5matriz?5para@")
+  %23 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DB@LDMAFDPM@Resultado?5final?5calculado?3?5a?5?$DN?53@")
+  %24 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@")
+  %25 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BL@BCEBIOFC@Ecuacion?5leida?3?51m?$CL1n?5?$DN?58?6?$AA@")
+  %26 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@FOPALNKH@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %27 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@PNKGDLAO@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %28 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BL@GMMMHCAO@Ecuacion?5leida?3?51m?91n?5?$DN?52?6?$AA@")
+  %29 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@FOPALNKH@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %30 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DL@CDMOHJJH@Extraido?3?5Coeficiente?5?91?40?5con?5V@")
+  %31 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@BOAKDCCH@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@")
+  %32 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CH@IPMBDGEB@Analizando?5consistencia?5de?5siste@")
+  %33 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@LAOGCLBB@2?5ecuaciones?5con?52?5incognitas?5de@")
+  %34 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CN@CAEOBDFP@Generando?5espacio?5de?5matriz?5para@")
+  %35 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DB@DDGJBCJI@Resultado?5final?5calculado?3?5m?5?$DN?55@")
+  %36 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@")
+  %37 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@DJCKBGNN@Ecuacion?5leida?3?53p?$CL2q?5?$DN?514?6?$AA@")
+  %38 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@ILAJLJPJ@Extraido?3?5Coeficiente?53?40?5con?5Va@")
+  %39 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@MJJLONDE@Extraido?3?5Coeficiente?52?40?5con?5Va@")
+  %40 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@KPBBAIKM@Ecuacion?5leida?3?51p?$CL4q?5?$DN?518?6?$AA@")
+  %41 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@HKJJBGJC@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %42 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@FLBKMI@Extraido?3?5Coeficiente?54?40?5con?5Va@")
+  %43 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@OKIDHPGH@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@")
+  %44 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CH@DKMIFNEO@Analizando?5consistencia?5de?5siste@")
+  %45 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@LAOGCLBB@2?5ecuaciones?5con?52?5incognitas?5de@")
+  %46 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CN@JFEHHIFA@Generando?5espacio?5de?5matriz?5para@")
+  %47 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DB@HBNDINPO@Resultado?5final?5calculado?3?5p?5?$DN?52@")
+  %48 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@")
+  %49 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BL@MKDFDKGK@Ecuacion?5leida?3?51r?$CL1s?5?$DN?55?6?$AA@")
+  %50 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@OCNBAGD@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %51 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@NJMPJADL@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %52 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BL@FLAPMPDI@Ecuacion?5leida?3?52r?$CL1s?5?$DN?58?6?$AA@")
+  %53 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@GKMNGLJN@Extraido?3?5Coeficiente?52?40?5con?5Va@")
+  %54 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@NJMPJADL@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %55 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BL@LOCGOLDM@Ecuacion?5leida?3?51r?91s?5?$DN?51?6?$AA@")
+  %56 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@OCNBAGD@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %57 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DL@HKHNCKC@Extraido?3?5Coeficiente?5?91?40?5con?5V@")
+  %58 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@DANEMPEF@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@")
+  %59 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CH@JDEFEBKL@Analizando?5consistencia?5de?5siste@")
+  %60 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@PHPFNNOK@3?5ecuaciones?5con?52?5incognitas?5de@")
+  %61 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DB@IKPPFCBB@?$FLERROR?$FN?5Sistema?5no?5balanceado?5di@")
+  %62 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CN@DMMKGELF@Generando?5espacio?5de?5matriz?5para@")
+  %63 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0GB@EILIPIFJ@?$FLERROR?5MATEMATICO?$FN?5Dimensiones?5d@")
+  %64 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@")
+  %65 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BL@HIJHLAON@Ecuacion?5leida?3?51u?$CL1v?5?$DN?56?6?$AA@")
+  %66 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@EEBDJLCI@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %67 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@OHEFBNIB@Extraido?3?5Coeficiente?51?40?5con?5Va@")
+  %68 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0BM@NNJAIDFL@Ecuacion?5leida?3?52u?$CL2v?5?$DN?512?6?$AA@")
+  %69 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@CAPDOANG@Extraido?3?5Coeficiente?52?40?5con?5Va@")
+  %70 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0DK@IDKFGGHP@Extraido?3?5Coeficiente?52?40?5con?5Va@")
+  %71 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@KFLOGAHI@?6?$DO?$DO?5INICIANDO?5ENTORNO?5PARA?3?5sist@")
+  %72 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CH@IFJLLPJ@Analizando?5consistencia?5de?5siste@")
+  %73 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CL@LAOGCLBB@2?5ecuaciones?5con?52?5incognitas?5de@")
+  %74 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0CN@KHNGJOOH@Generando?5espacio?5de?5matriz?5para@")
+  %75 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EO@JMINKOPA@?$FLERROR?5MATEMATICO?$FN?5Sistema?5Incom@")
+  %76 = call i32 (ptr, ...) @printf(ptr noundef @"??_C@_0EJ@DPLKABPD@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@")
   ret void
 }
 
@@ -317,7 +490,7 @@ attributes #2 = { "no-trapping-math"="true" "stack-protector-buffer-size"="8" "t
 !llvm.ident = !{!7}
 
 !0 = distinct !DICompileUnit(language: DW_LANG_C11, file: !1, producer: "clang version 22.1.6 (https://github.com/llvm/llvm-project fc4aad7b5db3fff421df9a9637605b9ca5667881)", isOptimized: false, runtimeVersion: 0, emissionKind: NoDebug, splitDebugInlining: false, nameTableKind: None)
-!1 = !DIFile(filename: "solve_sel_bridge.c", directory: "C:\\Users\\User\\Documents\\COMPILADORES_PROYECTO_FINAL")
+!1 = !DIFile(filename: "solve_sel_bridge.c", directory: "C:\\Users\\User\\Desktop\\Teoria-de-compiladores_Final")
 !2 = !{i32 2, !"Debug Info Version", i32 3}
 !3 = !{i32 1, !"wchar_size", i32 2}
 !4 = !{i32 8, !"PIC Level", i32 2}
